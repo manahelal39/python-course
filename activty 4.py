@@ -1,0 +1,10 @@
+book1=100
+book2=150
+book3=200
+book4=250
+book5=300
+book6=350
+total= book1 + book2 + book3 + book4 + book5 + book6
+print("total=",total)
+avg=total/6
+print("average=",avg)
