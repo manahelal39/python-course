@@ -1,0 +1,52 @@
+print("#####################")
+print("Holday actvity planner ")
+print("######################")
+print("pick your holday tapy\n")
+print("1)Beach holday ")
+print("2)mounten holday ")
+Holday_chies=int(input("Enter your choice"))
+if  Holday_choice==1:
+    print("\n wow! wonderful place")
+    print("pick your beach holday activity\n")
+    print("1)sand castele bulding!")
+    print("2)swimming in the beach!")
+
+bach_choice=int(input("Enter your choice"))
+if beach_choice ==1:
+    print ("wondwerful idya !")
+    print("great idya!")
+    print("========================================================")
+    print("Enjoy the journey")
+    print("========================================================")
+elif beach_choice==2:
+    print("i think you love swim becuse you choose swimming in the beach !")
+    print()
+    print("===========================================================")
+    print ("Enjoy the journouy")
+    print("=================================================================")
+else: 
+    print("invalid choice")
+    print ("pleas choice a rite choce")
+elifHolday_chies==2:
+print ("wow!")
+print("pick you holday !#")
+print("1)get ready hiking!")
+print("2)watching the sun rise!") 
+nountion_choice=int(input("Enter your choice"))
+nountion_choice==1:
+print ("wow you love hiking")
+print ("you love walking ")
+print()
+print("========================================================================")
+elifnountion_choice==2:
+print("watching the sun rise!")
+print("bering ice tea to watch the sun rise!")
+print()
+print("================================================================")
+print("Enjoy the journey")
+print("================================================================")
+else:   print("invalid choice")
+print ("pleas choice a rite choce")
+else: 
+    print("invalid choice")
+    print ("pleas choice a rite choce")
